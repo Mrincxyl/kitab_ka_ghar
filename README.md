@@ -544,60 +544,6 @@ npm run build
 
 Then run the backend and frontend and manually test the routes and demo accounts.
 
-## Create a GitHub Repository and Push
-
-The project should first contain a `.gitignore` that excludes dependencies, environment files, build output and uploaded runtime files.
-
-### Step 1: Initialize Git
-
-From the project root:
-
-```powershell
-cd C:\Users\tohid\Downloads\kitabghar\kitabghar
-git init
-git branch -M main
-```
-
-### Step 2: Check files before committing
-
-```powershell
-git status
-```
-
-Confirm that `backend/.env`, `node_modules`, `frontend/dist` and runtime uploads are not listed.
-
-### Step 3: Create the GitHub repository
-
-1. Sign in to GitHub.
-2. Select **New repository**.
-3. Enter a repository name, for example `kitabghar`.
-4. Add a description.
-5. Choose Public or Private.
-6. Do not initialize with README, `.gitignore` or license if the local project already contains them.
-7. Create the repository.
-
-### Step 4: Commit and push
-
-Replace `YOUR_GITHUB_USERNAME` with the GitHub username and `YOUR_REPOSITORY_NAME` with the repository name:
-
-```powershell
-git add .
-git commit -m "Initial commit: Complete KitabGhar ebook management system"
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git
-git push -u origin main
-```
-
-If GitHub uses authentication with a Personal Access Token instead of a password, enter the token as the password when prompted.
-
-### Step 5: Verify the push
-
-```powershell
-git remote -v
-git status
-git log --oneline
-```
-
-Open the GitHub repository in a browser and confirm that README, `frontend`, `backend` and `database` are present.
 
 ## Deployment Notes
 
